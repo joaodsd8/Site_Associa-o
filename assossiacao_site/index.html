@@ -3,49 +3,74 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Associação </title>
+  <title>Associação</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <h1>Associação</h1>
-    <nav>
-      <a href="#sobre">Sobre</a>
-      <a href="#atividades">Atividades</a>
-      <a href="#contactos">Contactos</a>
-    </nav>
+
+  <!-- ===== CABEÇALHO ===== -->
+  <header class="main-header">
+    <div class="top-bar">
+      <img src="logo.png" alt="Logótipo" class="logo">
+
+      <nav class="main-nav">
+        <a href="index.html">A Associação</a>
+        <a href="sobre.html">Sobre Nós</a>
+        <a href="sensei.html">O Nosso Sensei</a>
+        <a href="contactos.html" class="contact-btn">Contactos</a>
+        <button class="menu-btn" onclick="toggleSidebar()">&#8943;</button>
+      </nav>
+    </div>
+
+    <div class="social-bar">
+      <a href="#" target="_blank"><img src="facebook.png" alt="Facebook"></a>
+      <a href="#" target="_blank"><img src="youtube.png" alt="YouTube"></a>
+      <a href="#" target="_blank"><img src="instagram.png" alt="Instagram"></a>
+      <a href="#" target="_blank"><img src="tiktok.png" alt="TikTok"></a>
+      <a href="#" target="_blank"><img src="linkedin.png" alt="LinkedIn"></a>
+      <a href="#" target="_blank"><img src="whatsapp.png" alt="WhatsApp"></a>
+      <a href="#" target="_blank"><img src="teamviewer.png" alt="TeamViewer"></a>
+      <a href="mailto:info@associacao.pt"><img src="email.png" alt="Email"></a>
+    </div>
   </header>
 
-  <section class="hero">
-    <h2>Bem-vindo!</h2>
-    <p>Unidos pela solidariedade e pela força da comunidade.</p>
-    <button onclick="scrollToSection('sobre')">Saber mais</button>
-  </section>
+  <!-- ===== SIDEBAR ===== -->
+  <aside id="sidebar" class="sidebar">
+    <a href="index.html">A Associação</a>
+    <a href="sobre.html">Sobre Nós</a>
+    <a href="sensei.html">O Nosso Sensei</a>
+    <a href="contactos.html">Contactos</a>
+  </aside>
 
-  <section id="sobre" class="fade-in">
-    <h2>Sobre Nós</h2>
-    <p>A Associação é uma organização sem fins lucrativos dedicada a apoiar famílias, promover atividades culturais e fortalecer os laços da comunidade.</p>
-  </section>
+  <!-- ===== CONTEÚDO PRINCIPAL ===== -->
+  <main>
+    <section class="hero">
+      <h2>Bem-vindo!</h2>
+      <p>Unidos pela solidariedade e pela força da comunidade.</p>
+    </section>
 
-  <section id="atividades" class="fade-in">
-    <h2>Atividades</h2>
-    <ul>
-      <li>Exame dia 23</li>
-      <li>Campanhas de voluntariado</li>
-      <li>Projetos educativos e desportivos</li>
-    </ul>
-  </section>
+    <section>
+      <h2>Atividades</h2>
+      <ul>
+        <li>Exame dia 23</li>
+        <li>Campanhas de voluntariado</li>
+        <li>Projetos educativos e desportivos</li>
+      </ul>
+    </section>
+  </main>
 
-  <section id="contactos" class="fade-in">
-    <h2>Contactos</h2>
-    <p>Email: <a href="mailto:info@associacao.pt">info@associacao.pt</a></p>
-    <p>Telefone: (+351) 936 228 340</p>
-  </section>
-
+  <!-- ===== RODAPÉ ===== -->
   <footer>
     <p>&copy; 2025 Associação</p>
   </footer>
 
-  <script src="script.js"></script>
+  <!-- ===== SCRIPT ===== -->
+  <script>
+    function toggleSidebar() {
+      const sidebar = document.getElementById('sidebar');
+      sidebar.classList.toggle('active');
+    }
+  </script>
+
 </body>
 </html>
