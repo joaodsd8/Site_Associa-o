@@ -1,0 +1,93 @@
+/* Estilo base */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  background: #ffffff;
+  color: #111;
+}
+
+/* Cabeçalho */
+header {
+  background-color: #111;
+  color: #fff;
+  padding: 1.5rem;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.4);
+}
+
+nav a {
+  color: #fff;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #e6e0e0;
+}
+
+/* Secção inicial */
+.hero {
+  text-align: center;
+  padding: 4rem 2rem;
+  background: linear-gradient(135deg, #e60000, #ff4d4d);
+  color: white;
+  animation: fadeIn 2s ease-in;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.3);
+}
+
+button {
+  background: #111;
+  color: white;
+  border: 2px solid #e60000;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: #e6e3e3;
+  border-color: #111;
+}
+
+/* Secções internas */
+section {
+  padding: 2rem;
+  max-width: 800px;
+  margin: auto;
+  border-bottom: 1px solid #ffffff;
+}
+
+h2 {
+  color: #e60000;
+}
+
+/* Rodapé */
+footer {
+  text-align: center;
+  background: #111;
+  color: #fff;
+  padding: 1rem;
+  margin-top: 2rem;
+}
+
+/* Animações */
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInUp 1s ease forwards;
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
